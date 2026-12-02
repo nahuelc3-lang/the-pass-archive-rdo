@@ -3,12 +3,13 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const fmt = d => d ? MES[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4) : 'sin fecha';
+const lv = r => r.level ?? (r.level_range ? +r.level_range.split('-')[0] : 1e9);
 const nm = r => r.names.official_es || r.names.excel_es;
 const pic = (o, alt) => o.image ? `<img src="${esc(o.image)}" alt="${esc(alt)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'img',textContent:'Imagen pendiente'}))">` : '<div class="img">Imagen pendiente</div>';
 function rcard(r, D, showPass) {
   const p = D.pmap[r.pass_id], ev = D.ev[r.id] || [];
-  return `<article class="card">${pic(r, nm(r))}<b>${esc(nm(r))}</b><br><span class="m">${esc(D.cmap[r.category].name)}${showPass ? ' · <a href="pase.html?id=' + p.id + '">' + esc(p.name) + '</a>' : ''}</span><br>` +
-    `<span class="tag">${r.level ? 'Nivel ' + r.level : 'Nivel: pendiente'}</span>${r.tier ? `<span class="tag">${r.tier === 'gratis' ? 'Gratis' : 'Prémium'}</span>` : ''}` +
+  return `<article class="card">${pic(r, nm(r))}<b>${esc(nm(r))}</b>${r.names.en ? '<br><span class="m">' + esc(r.names.en) + '</span>' : ''}<br><span class="m">${esc(D.cmap[r.category].name)}${showPass ? ' · <a href="pase.html?id=' + p.id + '">' + esc(p.name) + '</a>' : ''}</span><br>` +
+    `<span class="tag">${r.level ? 'Nivel ' + r.level : r.level_range ? 'Niveles ' + r.level_range : 'Nivel: pendiente'}</span>${r.tier ? `<span class="tag">${r.tier === 'gratis' ? 'Gratis' : 'Prémium'}</span>` : ''}` +
     `${r.names.verification === 'verificado' ? '' : '<span class="tag gray">Nombre sin verificar</span>'}` +
     (showPass ? `<br><span class="m">${ev.length ? 'Regresó: ' + ev.map(e => esc(e.event) + ' (' + esc(e.date) + ')').join(', ') : 'Sin regresos registrados'}</span>` : '') + '</article>';
 }
@@ -36,7 +37,7 @@ const PAGES = {
     const p = D.pmap[new URLSearchParams(location.search).get('id')];
     if (!p || !p.has_data) { $('#app').innerHTML = '<p>Pase no encontrado. <a href="index.html">Volver al inicio</a></p>'; return; }
     document.title = p.name + ' — The Pass Archive';
-    const rs = D.rewards.filter(r => r.pass_id === p.id).sort((a, b) => (a.level ?? 1e9) - (b.level ?? 1e9));
+    const rs = D.rewards.filter(r => r.pass_id === p.id).sort((a, b) => lv(a) - lv(b));
     const cs = D.categories.filter(c => rs.some(r => r.category === c.id));
     $('#app').innerHTML = `<a href="index.html" class="m">← Todos los pases</a><h1 style="margin-top:12px">${esc(p.name)}</h1><p class="m">Pase ${p.number} · ${fmt(p.start)} (aprox.) · ${rs.length} recompensas registradas · niveles: ${p.levels || 'pendiente'}</p><div id="chips"><button class="chip on" data-c="">Todas (${rs.length})</button>${cs.map(c => `<button class="chip" data-c="${c.id}">${esc(c.name)} (${rs.filter(r => r.category === c.id).length})</button>`).join('')}</div><div class="grid" id="grid"></div>`;
     const draw = c => { $('#grid').innerHTML = rs.filter(r => !c || r.category === c).map(r => rcard(r, D, false)).join(''); };

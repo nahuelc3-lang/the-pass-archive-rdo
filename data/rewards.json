@@ -3858,12 +3858,12 @@
   "category": "atuendos",
   "subcategory": null,
   "set_id": null,
-  "level": null,
+  "level": 100,
   "tier": null,
   "names": {
    "excel_es": "El Morement (Parecido a Arthur)",
    "official_es": null,
-   "en": null,
+   "en": "Morement Outfit",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -3875,7 +3875,8 @@
   },
   "flags": [
    "nota_en_parentesis"
-  ]
+  ],
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-sombreros-01",
@@ -4028,7 +4029,7 @@
   "names": {
    "excel_es": "hebilla: pelo partido (hombre gato)",
    "official_es": null,
-   "en": null,
+   "en": "Split Hair Buckle",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4040,7 +4041,9 @@
   },
   "flags": [
    "nota_en_parentesis"
-  ]
+  ],
+  "level_range": "41-50",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-41-50"
  },
  {
   "id": "outlaw-pass-4-otros-accesorios-de-ropa-04",
@@ -4101,7 +4104,7 @@
   "names": {
    "excel_es": "Cinturón para armas y funda Estevez",
    "official_es": null,
-   "en": null,
+   "en": "Estevez Gun Belt",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4111,7 +4114,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "I8"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "91-100",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-otros-accesorios-de-ropa-07",
@@ -4124,7 +4129,7 @@
   "names": {
    "excel_es": "hebilla: Brokenhoof (hombre burro)",
    "official_es": null,
-   "en": null,
+   "en": "Brokenhoof Buckle",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4136,7 +4141,9 @@
   },
   "flags": [
    "nota_en_parentesis"
-  ]
+  ],
+  "level_range": "91-100",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-gestos-01",
@@ -4175,7 +4182,7 @@
   "names": {
    "excel_es": "Llamar (atraer)",
    "official_es": null,
-   "en": null,
+   "en": "Beckon",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4187,7 +4194,9 @@
   },
   "flags": [
    "nota_en_parentesis"
-  ]
+  ],
+  "level_range": "41-50",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-41-50"
  },
  {
   "id": "outlaw-pass-4-gestos-03",
@@ -4200,7 +4209,7 @@
   "names": {
    "excel_es": "Idea",
    "official_es": null,
-   "en": null,
+   "en": "Idea",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4210,7 +4219,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "K5"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "51-60",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-51-60"
  },
  {
   "id": "outlaw-pass-4-gestos-04",
@@ -4248,7 +4259,7 @@
   "names": {
    "excel_es": "mejor intento",
    "official_es": null,
-   "en": null,
+   "en": "Best Shot",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4258,7 +4269,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "K7"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "91-100",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-estilos-de-caminar-01",
@@ -4388,7 +4401,7 @@
   "names": {
    "excel_es": "Envoltura de tela - Ámbar",
    "official_es": null,
-   "en": null,
+   "en": "Cloth Wrap - Amber",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4398,7 +4411,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "M7"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "41-50",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-41-50"
  },
  {
   "id": "outlaw-pass-4-armas-personalizaciones-06",
@@ -4434,7 +4449,7 @@
   "names": {
    "excel_es": "Envoltura de tela - Amatista",
    "official_es": null,
-   "en": null,
+   "en": "Cloth Wrap - Amethyst",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4444,7 +4459,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "M9"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "91-100",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-armas-personalizaciones-08",
@@ -4553,7 +4570,7 @@
   "names": {
    "excel_es": "Gelatin",
    "official_es": null,
-   "en": null,
+   "en": "B.S. Edwards Gelatin",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4563,7 +4580,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "N6"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "41-50",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-41-50"
  },
  {
   "id": "outlaw-pass-4-banderas-de-campamento-05",
@@ -4576,7 +4595,7 @@
   "names": {
    "excel_es": "Baltz",
    "official_es": null,
-   "en": null,
+   "en": "Baltz Brewery",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4586,7 +4605,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "N7"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "51-60",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-51-60"
  },
  {
   "id": "outlaw-pass-4-banderas-de-campamento-06",
@@ -4812,7 +4833,7 @@
   "names": {
    "excel_es": "Fotografia de caza de pumas",
    "official_es": null,
-   "en": null,
+   "en": "Framed Photograph - Hunting Cougar",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4822,7 +4843,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "O11"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "51-60",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-51-60"
  },
  {
   "id": "outlaw-pass-4-fotografia-10",
@@ -4835,7 +4858,7 @@
   "names": {
    "excel_es": "Filtro de Herido",
    "official_es": null,
-   "en": null,
+   "en": "Advanced Camera Filter - Injured",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -4845,7 +4868,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "O12"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "51-60",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-51-60"
  },
  {
   "id": "outlaw-pass-4-fotografia-11",
@@ -5209,7 +5234,7 @@
   "names": {
    "excel_es": "cola silvestre: blanca y rojiza",
    "official_es": null,
-   "en": null,
+   "en": "Wild Tail - White & Auburn",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -5219,7 +5244,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "R11"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "51-60",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-51-60"
  },
  {
   "id": "outlaw-pass-4-caballo-10",
@@ -5349,7 +5376,7 @@
   "names": {
    "excel_es": "bigote de caballo - rizado",
    "official_es": null,
-   "en": null,
+   "en": "Horse Moustache - Curled",
    "aliases": [],
    "verification": "pendiente"
   },
@@ -5359,7 +5386,9 @@
    "sheet": "Outlaw Pass Nº4",
    "cell": "R17"
   },
-  "flags": []
+  "flags": [],
+  "level_range": "91-100",
+  "level_source": "https://www.misscandylicious.com/post/wr-co-club-rewards-outlaw-pass-no-4-rank-91-100"
  },
  {
   "id": "outlaw-pass-4-perros-01",
