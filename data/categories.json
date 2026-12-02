@@ -1,0 +1,97 @@
+[
+ {
+  "id": "atuendos",
+  "name": "Atuendos",
+  "order": 0
+ },
+ {
+  "id": "sombreros",
+  "name": "Sombreros",
+  "order": 1
+ },
+ {
+  "id": "camisas-prendas-superiores",
+  "name": "Camisas / prendas superiores",
+  "order": 2
+ },
+ {
+  "id": "guantes-manos",
+  "name": "Guantes / manos",
+  "order": 3
+ },
+ {
+  "id": "pantalones",
+  "name": "Pantalones",
+  "order": 4
+ },
+ {
+  "id": "botas",
+  "name": "Botas",
+  "order": 5
+ },
+ {
+  "id": "panuelos-cuellos",
+  "name": "Pañuelos / cuellos",
+  "order": 6
+ },
+ {
+  "id": "otros-accesorios-de-ropa",
+  "name": "Otros accesorios de ropa",
+  "order": 7
+ },
+ {
+  "id": "mascaras-para-caballo",
+  "name": "Máscaras para caballo",
+  "order": 8
+ },
+ {
+  "id": "gestos",
+  "name": "Gestos",
+  "order": 9
+ },
+ {
+  "id": "estilos-de-caminar",
+  "name": "Estilos de caminar",
+  "order": 10
+ },
+ {
+  "id": "armas-personalizaciones",
+  "name": "Armas / personalizaciones",
+  "order": 11
+ },
+ {
+  "id": "banderas-de-campamento",
+  "name": "Banderas de campamento",
+  "order": 12
+ },
+ {
+  "id": "fotografia",
+  "name": "Fotografía",
+  "order": 13
+ },
+ {
+  "id": "ropa-de-cripps",
+  "name": "Ropa de Cripps",
+  "order": 14
+ },
+ {
+  "id": "cripps-musica",
+  "name": "Cripps — música",
+  "order": 15
+ },
+ {
+  "id": "perros",
+  "name": "Perros",
+  "order": 16
+ },
+ {
+  "id": "caballo",
+  "name": "Caballo",
+  "order": 17
+ },
+ {
+  "id": "corte-de-pelo",
+  "name": "Corte de Pelo",
+  "order": 18
+ }
+]

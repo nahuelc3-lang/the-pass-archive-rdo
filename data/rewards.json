@@ -1,0 +1,8788 @@
+[
+ {
+  "id": "outlaw-pass-1-atuendos-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Atuendo Woodward",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "B3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-atuendos-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Atuendo Cordell",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "B4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-sombreros-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Sombrero Frontiersman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-sombreros-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Sombrero Prowler",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "C4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-sombreros-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Sombrero Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "C5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-camisas-prendas-superiores-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa y tirantes Frontiersman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-camisas-prendas-superiores-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa y pañuelo Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-camisas-prendas-superiores-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaleco Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "D5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-camisas-prendas-superiores-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "D6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-guantes-manos-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guantes Larkin",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "E3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-guantes-manos-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guantes Frontiersman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "E4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-pantalones-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pantalones Frontiersman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "F3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-pantalones-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pantalones Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "F4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-botas-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Botas Frontiersman y polainas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-botas-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Botas Nosalida y polainas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "G4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-panuelos-cuellos-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Frontiersman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-panuelos-cuellos-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Espíritu de 1776",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "H4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-panuelos-cuellos-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Espantapajaros",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "H5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-panuelos-cuellos-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Nosalida",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "H6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Protectores de cuero para los brazos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de cinturón Luminary",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de cinturón Fortune",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Gafas de acero",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-05",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Espuelas Goldwing",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-otros-accesorios-de-ropa-06",
+  "pass_id": "outlaw-pass-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de coronación",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "I8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-mascaras-para-caballo-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Máscara de ciervo pintada",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "J3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-mascaras-para-caballo-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Máscara de búfalo salvaje",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "J4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-mascaras-para-caballo-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Máscara de carnero de la muerte",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "J5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-gestos-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "¡Ta-da!",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-gestos-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Esquema",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-gestos-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Gallina",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-gestos-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Grito de Guerra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "K6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-estilos-de-caminar-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "estilos-de-caminar",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Estilo de caminar Veterano",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "L3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-estilos-de-caminar-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "estilos-de-caminar",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Estilo de caminar Easy Rider",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "L4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-armas-personalizaciones-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Acabado de cuero para armas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-armas-personalizaciones-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Acabado de metal para armas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-armas-personalizaciones-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Acabado de barniz para armas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de esturión",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de buitre",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de coyote",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de ciervo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-05",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de oso",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-06",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de caimán",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-07",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de Morgan",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-banderas-de-campamento-08",
+  "pass_id": "outlaw-pass-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandera de águila",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "N10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-fotografia-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Conjunto de fondo: Roles especializados",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-fotografia-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Poses para grupos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-fotografia-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Poses Notables",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "O5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-fotografia-04",
+  "pass_id": "outlaw-pass-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Conjunto: de antecedentes rurales",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "O6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-ropa-de-cripps-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Atuendo Bandido de Cripps",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "P3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-ropa-de-cripps-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Uniforme de Veterano de Cripps",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "P4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-ropa-de-cripps-03",
+  "pass_id": "outlaw-pass-1",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Trampero",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "P5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-cripps-musica-01",
+  "pass_id": "outlaw-pass-1",
+  "category": "cripps-musica",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pieza de armónica para Cripps",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "Q3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-1-cripps-musica-02",
+  "pass_id": "outlaw-pass-1",
+  "category": "cripps-musica",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pieza de armónica para Cripps 2",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº1",
+   "cell": "Q4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-atuendos-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El Clelland (Jhon RD1)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "B3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-atuendos-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El Haraway (Arthur Morgan)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "B4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-sombreros-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-sombreros-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "C4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-camisas-prendas-superiores-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa y Chaleco Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-camisas-prendas-superiores-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-camisas-prendas-superiores-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "D5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-camisas-prendas-superiores-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "D6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-camisas-prendas-superiores-05",
+  "pass_id": "outlaw-pass-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Poncho Rebelion",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "D7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-guantes-manos-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guanteletes de Harshaw",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "E3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-pantalones-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "F3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-pantalones-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "F4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-botas-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-botas-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "G4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-panuelos-cuellos-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandana Rexroad",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-panuelos-cuellos-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Pittman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "H4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Parche en el ojo Rafferty",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla Turquesa",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla ojo de tigres",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de citrino",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-05",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Gafas tintas Belcourt",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-otros-accesorios-de-ropa-06",
+  "pass_id": "outlaw-pass-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Ruby",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "I8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-mascaras-para-caballo-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Ciervo pintada",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "J3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-mascaras-para-caballo-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Demonio con cuernos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "J4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-mascaras-para-caballo-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Vibora enjaulada",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "J5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-mascaras-para-caballo-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "mascaras-para-caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Diente de sable",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "J6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Vieja Danza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rendirse",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Danza elegante",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Lanzamiento de moneda",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-05",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Danza salvaje",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-gestos-06",
+  "pass_id": "outlaw-pass-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Nuevos hilos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "K8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-estilos-de-caminar-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "estilos-de-caminar",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cuerno verde",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "L3"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-armas-personalizaciones-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tela de jengibre para Repeticiones y Rifles",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-armas-personalizaciones-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tela de crema para repeticiones y rifles",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-armas-personalizaciones-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tela de Ceniza para repeticiones y rifles",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-armas-personalizaciones-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tela de Carmesí para repeticiones y rifles",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Ancla",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Lally Cola",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bagre",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Jolly Jack´s",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-05",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Old Blood Eyes",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-06",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Lucifer´s Cradle",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-banderas-de-campamento-07",
+  "pass_id": "outlaw-pass-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Prairie Moon",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "N9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Ciervo (Buck)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Teatro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Alce (Elk)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O5"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-04",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose Rebelde",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-05",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Oso",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-06",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Nevado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-07",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose Compania",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-08",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Set de Playa",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-09",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Lobo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-fotografia-10",
+  "pass_id": "outlaw-pass-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Licor de luna (bar)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "O12"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-2-ropa-de-cripps-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camper",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "P3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-ropa-de-cripps-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Escudero",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "P4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-ropa-de-cripps-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Mercenario",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "P5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-cripps-musica-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "cripps-musica",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pieza de armónica para Cripps",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "Q3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-cripps-musica-02",
+  "pass_id": "outlaw-pass-2",
+  "category": "cripps-musica",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pieza de armónica para Cripps 2",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "Q4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-cripps-musica-03",
+  "pass_id": "outlaw-pass-2",
+  "category": "cripps-musica",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pieza de armónica para Cripps 3",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "Q5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-2-perros-01",
+  "pass_id": "outlaw-pass-2",
+  "category": "perros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Husky",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº2",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-atuendos-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El Dedham (Bill RDR 2)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "B3"
+  },
+  "flags": [
+   "espacios_limpiados",
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-atuendos-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El Zapatero (Javier RDR 2)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "B4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-sombreros-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Clovelly",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-sombreros-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Amador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "C4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-sombreros-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Burdall",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "C5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-sombreros-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Gorra Abbeyton",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "C6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-camisas-prendas-superiores-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Clovelly",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-camisas-prendas-superiores-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisón Abbeyton",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-camisas-prendas-superiores-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo Amador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "D5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-pantalones-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pantalones de capa",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "F3"
+  },
+  "flags": [
+   "espacios_limpiados"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-pantalones-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Amador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "F4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-botas-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Clovelly",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-botas-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Amador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "G4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Anillos Buckden",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "doblar hebilla (castor)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tirantes caídos Clovelly",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Caballero (Wapiti)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I6"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-05",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Mascara de Bandido",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-06",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla Iguge (Pantera)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I8"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-otros-accesorios-de-ropa-07",
+  "pass_id": "outlaw-pass-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebillda Espíritu dorado (Oso)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "I9"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-gestos-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Batir el Pecho",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-gestos-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Danza segura",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-gestos-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Piedra, Papel o Tijera",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-gestos-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Danza formal",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "K6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-estilos-de-caminar-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "estilos-de-caminar",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Borracho",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "L3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "veta de madera arrinconada",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M3"
+  },
+  "flags": [
+   "espacios_limpiados"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Salvia",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Incrustación de esmalte - Rojo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - cobalto",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-05",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Incrustación esmaltada - Azul",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-06",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Incrustación esmaltada - Verde",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-07",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Incrustación enemiga - Amarillo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M9"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-armas-personalizaciones-08",
+  "pass_id": "outlaw-pass-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Nuevo estilo de metal disponible",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "M10"
+  },
+  "flags": [
+   "no_parece_objeto"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-banderas-de-campamento-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "West Elizabeth",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-banderas-de-campamento-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "New Hanover",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "N4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-banderas-de-campamento-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Saint Denis",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "N5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-banderas-de-campamento-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guarma",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "N6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro Rojo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-02",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Cazador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-03",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose: Fusileros",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-04",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de créditos finales",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-05",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose: Socialitas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-06",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Pantano",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-07",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de Carbón",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-08",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose: Cazadores",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-09",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro Ebrio",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-10",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo: Exotico (Desierto piramide)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O12"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-11",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de Guarma",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O13"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-fotografia-12",
+  "pass_id": "outlaw-pass-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose: Canino",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "O14"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-ropa-de-cripps-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "ropa-de-cripps",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cabrero",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "P3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-3-perros-01",
+  "pass_id": "outlaw-pass-3",
+  "category": "perros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pastor Australiano",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº3",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-atuendos-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El Morement (Parecido a Arthur)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "B3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-sombreros-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Afortunado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-camisas-prendas-superiores-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo de piel Washwood",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-guantes-manos-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guantes Oscroft",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "E3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-pantalones-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaps Lowden (Chaparrera)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "F3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Máscara de diente de hierro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla: de dos cuernos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla: pelo partido (hombre gato)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I5"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla Rattletail",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "encanto del hastial (debajo del cinturon)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I7"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-06",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cinturón para armas y funda Estevez",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-otros-accesorios-de-ropa-07",
+  "pass_id": "outlaw-pass-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla: Brokenhoof (hombre burro)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "I9"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-gestos-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "efluvio (derramar) (dar corazon?)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "K3"
+  },
+  "flags": [
+   "nota_en_parentesis",
+   "duda_en_nombre"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-gestos-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Llamar (atraer)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "K4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-gestos-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Idea",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-gestos-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cuckoo (Loquito)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "K6"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-gestos-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "mejor intento",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "K7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-estilos-de-caminar-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "estilos-de-caminar",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "inquisitivo / curioso",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "L3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de Tela - Escarlata",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltorio de tela - índigo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "chaqueta cruzada verde salvia con estampado de lunares",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M5"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Magenta",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Ámbar",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-06",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Blanca",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-07",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Amatista",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-armas-personalizaciones-08",
+  "pass_id": "outlaw-pass-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "chal cruzado de tartán color óxido",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "M10"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Clam Juice",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "El duo (Ciervo y Lobo o algo asi)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Festa",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Gelatin",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Baltz",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-banderas-de-campamento-06",
+  "pass_id": "outlaw-pass-4",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Yegua del atardecer",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "N8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose de Entretenimiento",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fotografia de Caida (Cascada)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fotografia de Emerald Ranch",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "filtro de paso de azul (camara)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O6"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo de Gardin (Sala de fotos)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O7"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-06",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose Jaulas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-07",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fotografia de Uapití al amanecer",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-08",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de cámara de baja",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-09",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fotografia de caza de pumas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-10",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de Herido",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O12"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-11",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de Dead Eye",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O13"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-12",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fotografia naturalista",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O14"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-13",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose agente de recuperación",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O15"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-14",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de paso amarillo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O16"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-15",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro omitir el blanqueado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O17"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-16",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose de una banda de banjo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O18"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-fotografia-17",
+  "pass_id": "outlaw-pass-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "fondo de instalación (pasto y caballo)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "O19"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-caballo-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cola al natural – tostado y blanco",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-02",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "bigote estilo herradura: discreto",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-03",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "crin suelta - blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R5"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-caballo-04",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "crin suelta - leonado y blanco",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-05",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Crin desollada - Blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-06",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cola salvaje - Blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-07",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hombre desollado - blanco y rojizo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-08",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "crin suelta - blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R10"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-caballo-09",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cola silvestre: blanca y rojiza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-10",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena elegante - blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R12"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-11",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltorio de tela - esmeralda",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R13"
+  },
+  "flags": [
+   "categoria_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-4-caballo-12",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "elegante melena - blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R14"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-13",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cola salvaje - caoba y blanco",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R15"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-14",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "elegante melena: blanca y rojiza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R16"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-caballo-15",
+  "pass_id": "outlaw-pass-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "bigote de caballo - rizado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "R17"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-4-perros-01",
+  "pass_id": "outlaw-pass-4",
+  "category": "perros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Husky Rojo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº4",
+   "cell": "S3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-sombreros-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-sombreros-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Nodriza (Nursteed)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "C4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-camisas-prendas-superiores-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-camisas-prendas-superiores-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaleco Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-camisas-prendas-superiores-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaqueta Aguado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "D5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-camisas-prendas-superiores-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaleco Portbridge",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "D6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-camisas-prendas-superiores-05",
+  "pass_id": "outlaw-pass-5",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Abrigo Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "D7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-guantes-manos-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Guantes Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "E3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-pantalones-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fauchex",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "F3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-botas-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Faucheux",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-panuelos-cuellos-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Falsa Barba",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-otros-accesorios-de-ropa-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla softpaw (nutria)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "I3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-otros-accesorios-de-ropa-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla greysnout (lobo)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "I4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-otros-accesorios-de-ropa-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla wetnose (perro con pelo feliz)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "I5"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-otros-accesorios-de-ropa-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "hebilla trimclaw (fino animal festejo)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "I6"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-gestos-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "ufff (calor)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-gestos-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "asombrado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-gestos-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "escuchar",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-gestos-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "facepalm (tonto)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K6"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-gestos-05",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "mover el dedo en señal de advertencia",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-gestos-06",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fack You",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K8"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-gestos-07",
+  "pass_id": "outlaw-pass-5",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "manos en las orejas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "K9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Envoltura de tela - Russet",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de lunares y jengibre",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de tela - azafrán",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de naturaleza de joya",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-05",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de tela - negra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-armas-personalizaciones-06",
+  "pass_id": "outlaw-pass-5",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "chal cruzado de tartán azul cobalto",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "M8"
+  },
+  "flags": [
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-banderas-de-campamento-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Schiffer",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-banderas-de-campamento-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Ambarino",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "N4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro tonico para la salud",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo Mansion escaleras",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cuadro cuenca de lucio",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O5"
+  },
+  "flags": [
+   "espacios_limpiados"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de juego fallido",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O6"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-05",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de rueda de arma",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O7"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-06",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo Salon",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-07",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro Deshonor",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-08",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Cuadro Alce Toro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-09",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "filtro de dos bandas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-10",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo Lago",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O12"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-11",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "filtro campo de batalla",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O13"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-fotografia-12",
+  "pass_id": "outlaw-pass-5",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "filtro occidental",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "O14"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Melena despeinada - negra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R3"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-caballo-02",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - piedra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R4"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-03",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - natural",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R5"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-caballo-04",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - negra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R6"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-caballo-05",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - natural",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R7"
+  },
+  "flags": [
+   "posible_duplicado"
+  ]
+ },
+ {
+  "id": "outlaw-pass-5-caballo-06",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "bigote tipo herradura - bigote estilo manillar",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R8"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-07",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena revuelta - blanco y negro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R9"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-08",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cola silvestre - blanca y de color canela",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R10"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-09",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - negra y blanca",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R11"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-caballo-10",
+  "pass_id": "outlaw-pass-5",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "bigote tipo herradura: espeso",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "R12"
+  },
+  "flags": []
+ },
+ {
+  "id": "outlaw-pass-5-perros-01",
+  "pass_id": "outlaw-pass-5",
+  "category": "perros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pastor Australiano - Sable",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Outlaw Pass Nº5",
+   "cell": "S3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-atuendos-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "The Redcliff (Dutch RDR2)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "B3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-1-sombreros-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fircroft",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-camisas-prendas-superiores-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Rushword (color claro)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "D3"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-1-camisas-prendas-superiores-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Rushword (color oscura)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "D4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-1-panuelos-cuellos-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandana West Elizabeth",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-otros-accesorios-de-ropa-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de New Hannover",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-otros-accesorios-de-ropa-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Valentine",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-gestos-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "buscando problemas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-gestos-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "polla un róbalo (burla de nariz)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "K4"
+  },
+  "flags": [
+   "nota_en_parentesis",
+   "traduccion_dudosa"
+  ]
+ },
+ {
+  "id": "quick-draw-club-1-armas-personalizaciones-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "urdimbre de cuero - cereza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-armas-personalizaciones-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de tartán mostaza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-armas-personalizaciones-03",
+  "pass_id": "quick-draw-club-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura esmeralda para naturaleza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-armas-personalizaciones-04",
+  "pass_id": "quick-draw-club-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de cuero - salvia",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-armas-personalizaciones-05",
+  "pass_id": "quick-draw-club-1",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Variante de Revolver Cattleman",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-banderas-de-campamento-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Lemoyne",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-fotografia-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de ojo de aguila",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-fotografia-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Fondo Blossom (Japon)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "O4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-1-fotografia-03",
+  "pass_id": "quick-draw-club-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de menu de pausa",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "O5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-fotografia-04",
+  "pass_id": "quick-draw-club-1",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose de Ladrones",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "O6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-caballo-01",
+  "pass_id": "quick-draw-club-1",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - negra y ahumada",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-1-caballo-02",
+  "pass_id": "quick-draw-club-1",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena deshilachada - blanca y gris",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº1",
+   "cell": "R4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-atuendos-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "The Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "B3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-sombreros-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Haverhill",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-sombreros-02",
+  "pass_id": "quick-draw-club-2",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "C4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-camisas-prendas-superiores-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-pantalones-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "F3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-botas-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-panuelos-cuellos-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "collarín Rowberrow",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-otros-accesorios-de-ropa-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Annesburg",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-otros-accesorios-de-ropa-02",
+  "pass_id": "quick-draw-club-2",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Cataratas de Cumberland",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-gestos-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "este chico",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-gestos-02",
+  "pass_id": "quick-draw-club-2",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "banjo de aire",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de lunares de zafiro",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-02",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - repetidor lancaster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-03",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - repetidor evans",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-04",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de cuero - esmeralda",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-05",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de cuero - navy",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-06",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - repetidor litchfield",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M8"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-07",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - repetidor carabina",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M9"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-armas-personalizaciones-08",
+  "pass_id": "quick-draw-club-2",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle varmit",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "M10"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-banderas-de-campamento-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "banderas-de-campamento",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tennesse Walker",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "N3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-fotografia-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro Honorable",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-caballo-01",
+  "pass_id": "quick-draw-club-2",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cola salvaje - blanca y negra",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-2-caballo-02",
+  "pass_id": "quick-draw-club-2",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena descuidada - negra y ceniza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº2",
+   "cell": "R4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-camisas-prendas-superiores-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Chaqueta Layham",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-camisas-prendas-superiores-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "chaleco chatsworth",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-guantes-manos-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "guantes-manos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envolturas de madera de galera",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "E3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-otros-accesorios-de-ropa-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Van Horn",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-otros-accesorios-de-ropa-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Vista de Beadnell (parche)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "I4"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-3-otros-accesorios-de-ropa-03",
+  "pass_id": "quick-draw-club-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de pila de gemelos (carro tirado por varios caballos)",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "I5"
+  },
+  "flags": [
+   "nota_en_parentesis"
+  ]
+ },
+ {
+  "id": "quick-draw-club-3-otros-accesorios-de-ropa-04",
+  "pass_id": "quick-draw-club-3",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "máscara de gafas",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "I6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-gestos-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "beso volador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-gestos-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Boxeo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-gestos-03",
+  "pass_id": "quick-draw-club-3",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Insignificante",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "K5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de tartán de salvia",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle cerrojo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-03",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle de elefante",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-04",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle springfield",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-05",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "arma de jengibre en la naturaleza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-06",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle rolling block",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M8"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-07",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - rifle carcano",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M9"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-armas-personalizaciones-08",
+  "pass_id": "quick-draw-club-3",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "cuchillo bagshot",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "M10"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-fotografia-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de núcleo de estamina",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-fotografia-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pose con Jabali",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-caballo-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena descuidada - blanco y castaño rojizo",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "R3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-caballo-02",
+  "pass_id": "quick-draw-club-3",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena suelta - castaña y blanca",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "R4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-caballo-03",
+  "pass_id": "quick-draw-club-3",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena despeinada - negra y natural",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "R5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-caballo-04",
+  "pass_id": "quick-draw-club-3",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena elegante: castaña y blanca",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "R6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-3-corte-de-pelo-01",
+  "pass_id": "quick-draw-club-3",
+  "category": "corte-de-pelo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Corte corto entrecortado",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº3",
+   "cell": "T3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-atuendos-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "atuendos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "The Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "B3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-sombreros-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "sombreros",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "C3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-camisas-prendas-superiores-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Poncho de Forastero",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "D3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-camisas-prendas-superiores-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Camisa de Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "D4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-camisas-prendas-superiores-03",
+  "pass_id": "quick-draw-club-4",
+  "category": "camisas-prendas-superiores",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "abrigo de muelle de caza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "D5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-pantalones-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "pantalones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "F3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-botas-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "botas",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "G3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-panuelos-cuellos-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Bandana Lemoyne",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "H3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-panuelos-cuellos-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "panuelos-cuellos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Pañuelo Dunster",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "H4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-otros-accesorios-de-ropa-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla de Cornwall",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "I3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-otros-accesorios-de-ropa-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "otros-accesorios-de-ropa",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Hebilla Central Union",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "I4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-gestos-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tirar moco",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "K3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-gestos-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "gestos",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Tomar licor",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "K4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de lunares rojizos",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura de cuero - escarlata",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-03",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - escopeta corredera",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-04",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - escopeta repetidora",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M6"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-05",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - escopeta doble cañon",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M7"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-06",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "envoltura del cartucho - escopeta semiautomatica",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M8"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-armas-personalizaciones-07",
+  "pass_id": "quick-draw-club-4",
+  "category": "armas-personalizaciones",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Variante de pistola Mauser",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "M9"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-fotografia-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "pose de licor ilegal",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "O3"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-fotografia-02",
+  "pass_id": "quick-draw-club-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de cámara del espectador",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "O4"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-fotografia-03",
+  "pass_id": "quick-draw-club-4",
+  "category": "fotografia",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "Filtro de núcleo de salud",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "O5"
+  },
+  "flags": []
+ },
+ {
+  "id": "quick-draw-club-4-caballo-01",
+  "pass_id": "quick-draw-club-4",
+  "category": "caballo",
+  "subcategory": null,
+  "set_id": null,
+  "level": null,
+  "tier": null,
+  "names": {
+   "excel_es": "melena descuidada - castaño y ceniza",
+   "official_es": null,
+   "en": null,
+   "aliases": [],
+   "verification": "pendiente"
+  },
+  "notes": null,
+  "image": null,
+  "source": {
+   "sheet": "Quick Draw Club Nº4",
+   "cell": "R3"
+  },
+  "flags": []
+ }
+]
